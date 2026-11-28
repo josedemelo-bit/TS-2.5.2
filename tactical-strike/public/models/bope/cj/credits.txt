@@ -1,0 +1,52 @@
+********************
+CARL JOHNSON FOR 1.6
+********************
+Model		- Rockstar Games
+Porting .obj    - sea206 <www.tf3dm.com>
+Porting	.mdl	- mb.michael
+
+
+for any complaints just email me at : mbmichael.mbmns@gmail.com
+<Asia> <Indonesia (+62)> 
+
+After CJ's retired in gta, he's getting boring
+and lifeless, finaly CJ's accept the contract
+from Terrorist force to join their faction, but 
+there some mistake... CJ's accept the CT-Force 
+contract first. after that, CJ's lied to terror
+ist faction and leak some fatal info. now CJ's
+life more dangerous than be alive in GTA.
+
+REMEMBER if there dual elite bug happens, decompile model and
+compile the model using dual elite bug fix compile script (.qc) 
+at the folder. this happen because many people using random
+mp.dll / mpbots.dll
+
++ This have 2 choice ; CT or T Replacement
++ Included 2 backpack ; defusal kit / bomb
++ Fixed some vertice bugs
+
+other notes:
+
+1. Read carefully HELP SUPPORT if needed
+2. I Hope you like it 
+3. Don't forget to put mp_consistency 0
+4. And also don't forget to waitng my new models!
+
+release notes:
+
+Beta 3.0		-  Added backpack
+
+Beta 2.0		-  Fixed mismatch vertice
+
+Beta 1.0		-  Rig model
+	
+
+-------------------------------------------------------------------------------------
+(c) mb.michael // Back-To-1.6
+-------------------------------------------------------------------------------------
+
+
+
+
+

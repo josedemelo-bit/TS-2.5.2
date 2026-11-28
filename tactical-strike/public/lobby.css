@@ -1,0 +1,26 @@
+#menu{display:flex;align-items:stretch;justify-content:center;padding:0;background:linear-gradient(100deg,#0b0f14dc,#10171b60 53%,#0c1419bf),linear-gradient(0deg,#0b1118dd,transparent 45%);color:#faf8ef}
+.lobby{width:min(1440px,100%);margin:auto;min-height:100%;padding:0 clamp(20px,5vw,90px);display:flex;flex-direction:column}
+.topbar,.lobby footer,#musicDialog header{display:flex;align-items:center;justify-content:space-between}
+.topbar{gap:24px;border-bottom:1px solid #ffffff40;padding:18px 0}
+.brand{font:italic 1000 32px/1 system-ui;letter-spacing:-3px}.brand span,.heroTitle small,#stageName{color:#ffd052}
+.topbar nav{display:flex;gap:5px;margin-right:auto}.topbar nav button,.musicKey{background:transparent;color:#eee;border-radius:4px;padding:10px 16px}
+.topbar nav button[aria-pressed=true]{background:#f4f1df;color:#1b2021}.musicKey{font-size:20px;border:1px solid #ffffff50}
+.deck{position:relative;isolation:isolate;flex:1;min-height:530px;display:grid;grid-template-columns:1fr minmax(260px,330px);gap:32px;align-items:center;padding:36px 0}
+.heroTitle{align-self:start;pointer-events:none;z-index:1}.heroTitle small,.lobby footer,#stageName{font:700 11px/1.5 ui-monospace,monospace;letter-spacing:.16em}
+.heroTitle h1{font:italic 950 clamp(56px,7vw,110px)/.92 system-ui;letter-spacing:-.075em;margin:.1em 0;text-shadow:0 6px 30px #1116}
+#stage{position:absolute;inset:8% 32% 1% 4%;pointer-events:none;text-align:center}
+#modelStage{position:relative;width:100%;height:100%}.platform{position:absolute;bottom:8%;left:18%;width:64%;height:10%;border:1px solid #ffc754b3;border-radius:50%;background:radial-gradient(ellipse,#ffc45159,transparent 72%);box-shadow:0 0 32px #ffd65122}
+#stageName{position:absolute;bottom:0;left:0;right:0;text-shadow:0 2px 10px #000}
+.sidePane,#casesPane,#musicDialog{border:1px solid #ffffff35;background:#121b20f2;color:#faf8ef;border-top:3px solid #ffce48;border-radius:5px;padding:24px;box-shadow:0 18px 40px #0003}
+.sidePane{grid-column:2;z-index:2}.lobby h2,#musicDialog h2{font-size:25px;letter-spacing:-.04em;margin:0}.lobby label{margin:13px 0 5px;color:#cad0d1}.lobby select,.lobby input{font:inherit;width:100%;background:#263034;color:#fff;border:1px solid #89999b60;border-radius:3px;padding:9px}.lobby p,.lobby details{font-size:13px;color:#c6cece;line-height:1.5}.lobby summary{cursor:pointer;margin-top:10px}.lobby .launch{background:#ffce48;color:#141a1d;font-weight:900;border-radius:3px;min-height:44px}.sidePane .launch{width:100%}.launch span{float:right}.lobby button:focus-visible,.lobby select:focus-visible,.lobby summary:focus-visible{outline:3px solid white;outline-offset:2px}
+.lobby footer{padding:15px 0;border-top:1px solid #ffffff40;color:#cbd0cc;text-transform:uppercase}
+#casesPane{grid-column:1/-1;min-width:0}.deck:has(#casesPane:not([hidden])){grid-template-rows:auto 1fr;gap:12px}
+.reelWindow{position:relative;overflow:hidden;margin:20px 0;background:#0a1115;border:1px solid #526062;height:142px}
+#reel{display:flex;gap:8px;position:absolute;left:50%;top:10px;width:max-content}
+.lootCard{position:relative;display:flex;flex-flow:column;justify-content:end;flex:none;width:130px;height:120px;border-bottom:4px solid var(--tier);padding:8px;background:linear-gradient(0deg,#101419 8%,#111720ad 55%,#18222a25),var(--art) center/cover;line-height:1.12}.lootCard small{color:var(--tier);margin-top:4px}.pointer{position:absolute;height:100%;left:50%;border-left:2px solid #ffd052}.pointer:before{content:'';position:absolute;top:0;left:-7px;border:6px solid transparent;border-top-color:#ffd052}
+#musicDialog{width:min(480px,94vw);max-height:88vh}#musicDialog::backdrop{background:#080c12ce}
+@media(max-width:760px){.deck{grid-template-columns:1fr;gap:12px;padding:20px 0}.heroTitle{grid-column:1}.heroTitle h1{font-size:52px}#stage{position:relative;inset:auto;height:230px}.sidePane{grid-column:1}.topbar{gap:12px}.topbar nav button{padding:8px 10px}.lobby{padding:0 16px}.deck:has(#casesPane:not([hidden])){min-height:400px}.lobby footer{font-size:9px}}
+
+.brand span,.launch span{display:inline-block;position:relative;height:.65em;width:.65em;border-top:.12em solid currentColor;border-right:.12em solid currentColor;margin-left:.18em}
+.brand span:after,.launch span:after{content:'';position:absolute;width:115%;height:.12em;background:currentColor;right:0;top:-.06em;transform-origin:right center;transform:rotate(-45deg)}
+.launch span{margin:4px}
